@@ -1,0 +1,8 @@
+pybullet build time: Jan 29 2025 23:17:20
+/run/media/anon/T7_Shield/Projects/Bath/9_RL/Ass2/surgical/surgrl/agent.py:123: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  info = dict(critic_loss=float(critic_loss), q_mean=float(q1.mean()))
+[DDPG s3]    1000 steps  eval 0.00  train 0.00  Q  -3.95     217s
+[DDPG s3]    2000 steps  eval 0.00  train 0.00  Q  -7.19     403s
+[DDPG s3]    3000 steps  eval 0.00  train 0.00  Q -10.24     552s
+[DDPG s3]    4000 steps  eval 0.00  train 0.00  Q -13.03     713s

@@ -1,0 +1,18 @@
+pybullet build time: Jan 29 2025 23:17:20
+/run/media/anon/T7_Shield/Projects/Bath/9_RL/Ass2/surgical/surgrl/agent.py:153: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  info = dict(critic_loss=float(critic_loss), q_mean=float(q1.mean()))
+[TD3+HER s0]    1000 steps  eval 0.00  train 0.00  Q  -2.01      52s
+[TD3+HER s0]    2000 steps  eval 0.30  train 0.05  Q  -2.65      87s
+[TD3+HER s0]    3000 steps  eval 0.80  train 0.25  Q  -3.23     134s
+[TD3+HER s0]    4000 steps  eval 1.00  train 0.40  Q  -3.65     184s
+[TD3+HER s0]    5000 steps  eval 1.00  train 0.55  Q  -3.88     239s
+[TD3+HER s0]    6000 steps  eval 1.00  train 0.45  Q  -3.96     315s
+[TD3+HER s0]    7000 steps  eval 1.00  train 0.55  Q  -3.99     395s
+[TD3+HER s0]    8000 steps  eval 1.00  train 0.55  Q  -4.06     491s
+[TD3+HER s0]    9000 steps  eval 1.00  train 0.70  Q  -4.20     587s
+[TD3+HER s0]   10000 steps  eval 1.00  train 0.65  Q  -4.35     702s
+[TD3+HER s0]   11000 steps  eval 1.00  train 0.50  Q  -4.53     858s
+[TD3+HER s0]   12000 steps  eval 1.00  train 0.35  Q  -4.68     964s
+[TD3+HER s0]   13000 steps  eval 1.00  train 0.40  Q  -4.89    1080s
+[TD3+HER s0]   14000 steps  eval 1.00  train 0.35  Q  -5.10    1183s

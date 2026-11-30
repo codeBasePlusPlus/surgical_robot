@@ -1,0 +1,3 @@
+env_steps,episodes,eval_success,eval_return,train_success,critic_loss,actor_loss,q_mean,bc_loss,qfilter_frac,wall_time
+0,0,0.65,-42.75,,,,,,,0.0
+2500,50,0.3,-46.1,0.25,1.0167758911848068,2.510133409500122,-7.607294726371765,,,306.5820028781891

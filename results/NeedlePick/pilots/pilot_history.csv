@@ -1,0 +1,13 @@
+order,variant,description,exploration,success_before_rl,success_after_2500_rl_steps,diagnostic,source
+1,TD3+HER,pure RL; no demonstrations,"sigma 0.2, eps 0.3",0.00,0.00,"0.00 also at 5000 steps; HER relabels only 'needle stays on tray' goals",log transcription (seed 0; 10 eval episodes)
+2,TD3+HER+Demo100+QF-BC,Nair et al. (2018) Q-filtered BC; no warm-up,"sigma 0.2, eps 0.3",0.00,0.00,Q-filter kept only 7.4% of demo samples (critic untrained and flat),log transcription (seed 0; 10 eval episodes)
+3,TD3+HER+Demo100+QF-BC+WarmUp(5k),Q-filter after 5000-step BC + critic warm-up,"sigma 0.2, eps 0.3",0.00,0.00,Q-filter kept 5.2%: actor exploits critic over-estimation and switches imitation off,log transcription (seed 0; 10 eval episodes)
+4,TD3+HER+Demo100+TD3BC+WarmUp(10k),always-on BC with Q scaled by 2.5/mean|Q| (Fujimoto and Gu 2021),"sigma 0.2, eps 0.3",0.60,0.00,policy destroyed within 2500 steps,log transcription (seed 0; 10 eval episodes)
+5,same as 4,gentle exploration,"sigma 0.1, eps 0.1",0.60,0.00,policy destroyed within 2500 steps,log transcription (seed 0; 10 eval episodes)
+6,same as 4 + frozen normaliser + no action-L2,removes input drift of the warm-started policy,"sigma 0.1, eps 0.1",0.60,0.00,BC error on demos rose 0.007 -> 0.034: the Q-gradient pulls the actor off the demonstrations,log transcription (seed 0; 10 eval episodes)
+7,same as 6,default exploration,"sigma 0.2, eps 0.3",0.60,0.00,BC error 0.007 -> 0.034,log transcription (seed 0; 10 eval episodes)
+8,Residual RL beta=0.2,frozen BC base + TD3+HER residual (max 2 mm/step),"sigma 0.1, eps 0",0.65,0.00,train success 0.10,results/NeedlePick/pilots/Residual0.2/progress.csv (20 eval episodes)
+9,Residual RL beta=0.1,frozen BC base + TD3+HER residual (max 1 mm/step),"sigma 0.1, eps 0",0.65,0.30,train success 0.25; smallest drop of all RL variants,results/NeedlePick/pilots/Residual0.1/progress.csv (20 eval episodes)
+ref,Behaviour cloning,100 demos; supervised only,none,,,"0.00 until 5000 grad steps, peak 0.80 at 6000, 0.60 at 10000",results/NeedlePick/pilots/BC-100demos/progress.csv (10 eval episodes)
+ref,Scripted expert,SurRoL waypoint controller (privileged needle pose),none,,,1.00 (100/100 episodes),results/difficulty/NeedlePick.csv
+ref,Random policy,uniform actions,none,,,0.00 (0/100 episodes),results/difficulty/NeedlePick.csv

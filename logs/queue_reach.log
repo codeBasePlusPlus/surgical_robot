@@ -1,0 +1,15 @@
+9 jobs queued, 2 workers
+start NeedleReach_DDPGpHER_seed0
+start NeedleReach_DDPGpHER_seed1
+end   NeedleReach_DDPGpHER_seed0 rc=0 1175s
+start NeedleReach_DDPGpHER_seed2
+end   NeedleReach_DDPGpHER_seed1 rc=0 1185s
+start NeedleReach_TD3_seed0
+end   NeedleReach_TD3_seed0 rc=0 640s
+start NeedleReach_TD3_seed1
+end   NeedleReach_DDPGpHER_seed2 rc=0 775s
+start NeedleReach_TD3_seed2
+end   NeedleReach_TD3_seed1 rc=0 610s
+start NeedleReach_TD3pHER_seed0
+end   NeedleReach_TD3_seed2 rc=0 615s
+start NeedleReach_TD3pHER_seed1
